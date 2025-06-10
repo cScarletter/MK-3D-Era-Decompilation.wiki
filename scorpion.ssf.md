@@ -1,0 +1,1 @@
+# Scorpion's character models and possibly fight data.
