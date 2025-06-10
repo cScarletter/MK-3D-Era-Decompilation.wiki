@@ -2,22 +2,22 @@
 ## Click the number to go that directory in the original disc location. Click the title to go to the reorganized location.
 
 ## **Kombat Modes Player Select**
-### 0 _[Kombat Player Select]_
+### [0](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/disc%20content%20(original%20organization)/MKDA.PAK/art/_ssf%20unpacked/pselect.ssf/0%20(player%20select%20screen%20art.%20fighters%2C%20arenas%2C%20etc)) _[Kombat Player Select]_
 * Arena preview art
 * Default body character art (the one that appears on top of the character select)
 * Headshots and locked character headshots
 
-### 1 _[Chess Kombat Player Select]_
+### [1](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/disc%20content%20(original%20organization)/MKDA.PAK/art/_ssf%20unpacked/pselect.ssf/1%20(seems%20the%20same%20as%200)) _[Chess Kombat Player Select]_
 * Same as 0, but for Chess Kombat. Includes arena previews and full body versions of the art from 0.
 
-### 2 _[Puzzle Kombat Player Select]_
+### [2](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/disc%20content%20(original%20organization)/MKDA.PAK/art/_ssf%20unpacked/pselect.ssf/2%20(Puzzle%20fighter%20characters%20and%20powers)) _[Puzzle Kombat Player Select]_
 * Puzzle kombat fighters and power-ups icons.
 
 ## **Fighter Alt Body Art**
 
-3 _[Ashrah]_
+[3](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/disc%20content%20(original%20organization)/MKDA.PAK/art/_ssf%20unpacked/pselect.ssf/3%20(Ashrah%20alt%20costume%20body)) _[Ashrah]_
 
-4 _[Baraka]_
+[4](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/disc%20content%20(original%20organization)/MKDA.PAK/art/_ssf%20unpacked/pselect.ssf/4%20(Baraka%20alt%20costume%20body)) _[Baraka]_
 
 5 _[Bo Rai Cho]_
 
