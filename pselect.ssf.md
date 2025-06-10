@@ -1,7 +1,4 @@
-
-
-# pselect.ssf
-Contains character art that appears in the player select screen and on the side in the main menu. Includes both their default and alt attires.
+# Contains character art that appears in the player select screen and on the side in the main menu. Includes both their default and alt attires.
 
 ## **Kombat Modes Player Select**
 ### 0 _[Kombat Player Select]_
