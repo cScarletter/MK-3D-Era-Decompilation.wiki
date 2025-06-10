@@ -1,4 +1,5 @@
 # Contains character art that appears in the player select screen and on the side in the main menu. Includes both their default and alt attires.
+## Click the number to go that directory in the original disc location. Click the title to go to the reorganized location.
 
 ## **Kombat Modes Player Select**
 ### 0 _[Kombat Player Select]_
