@@ -1,7 +1,7 @@
-# Contains character art that appears in the player select screen and on the side in the main menu. Includes both their default and alt attires.
-## Click the number to go that directory in the original disc location. Click the title to go to the reorganized location.
+## File Description
+Contains character art that appears in the player select screen and on the side in the main menu. Includes both their default and alt attires.
 
-## **Kombat Modes Player Select**
+### **Kombat Modes Player Select**
 ### [0](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/disc%20content%20(original%20organization)/MKDA.PAK/art/_ssf%20unpacked/pselect.ssf/0%20(player%20select%20screen%20art.%20fighters%2C%20arenas%2C%20etc)) / [Kombat Player Select](https://github.com/cScarletter/MK-Deception-Decompilation/tree/main/PS2/reorganized/data/art/player_select/modes/kombat_arcade)
 * Arena preview art
 * Default body character art (the one that appears on top of the character select)
