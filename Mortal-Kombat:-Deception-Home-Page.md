@@ -1,0 +1,1 @@
+This page contains links to pages explaining the directories and files found within Mortal Kombat: Deception.
