@@ -1,1 +1,1 @@
-Welcome to the MK-Deception-Decompilation wiki!
+Welcome to the 3D Era Mortal Kombat decompilation wiki!
